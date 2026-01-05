@@ -1,0 +1,146 @@
+.recommendations-section {
+    padding: 40px 20px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.rec-group {
+    margin-bottom: 40px;
+}
+
+.rec-group:last-child {
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-title i {
+    color: #007bff;
+}
+
+.section-title i.fa-fire {
+    color: #ff4757;
+}
+
+.rec-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 5px 20px;
+    scrollbar-width: thin;
+    scrollbar-color: #007bff #f1f1f1;
+}
+
+.rec-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.rec-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.rec-scroll::-webkit-scrollbar-thumb {
+    background: #007bff;
+    border-radius: 10px;
+}
+
+.rec-card {
+    min-width: 220px;
+    max-width: 220px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.rec-card:hover {
+    transform: translateY(-5px);
+}
+
+.rec-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.rec-image-container {
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+}
+
+.rec-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rec-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #007bff;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.rec-tag.popular {
+    background: #ff4757;
+}
+
+.rec-info {
+    padding: 15px;
+}
+
+.rec-name {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.rec-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2f3542;
+}
+
+.rec-buy-btn {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    background: #007bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rec-buy-btn:hover {
+    background: #0056b3;
+    transform: scale(1.1);
+}
+
+.rec-buy-btn.added {
+    background: #2ed573;
+}
